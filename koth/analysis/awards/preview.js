@@ -92,11 +92,10 @@
         `<div class="award-popup-badge" title="${escapeText(`${award.title} · ${award.typeLabel}`)}">
           <div class="award-popup-art">${badgeSvg(award)}</div>
           <div class="award-popup-caption">
-            <div><span class="award-popup-label">Place</span> ${escapeText(award.positionLabel)}</div>
-            <div><span class="award-popup-label">Period</span> ${escapeText(award.periodLabel)}</div>
-            <div><span class="award-popup-label">Metric</span> ${escapeText(award.typeLabel)}</div>
-            <div><span class="award-popup-label">Value</span> ${escapeText(award.metricLabel)}</div>
-            <div><span class="award-popup-label">Map</span> ${escapeText(award.map)}</div>
+            <span class="award-popup-placement">${escapeText(award.positionLabel.replace(" Place", ""))}</span>
+            <span> · ${escapeText(award.periodLabel)} · ${escapeText(award.typeLabel)} · </span>
+            <span class="award-popup-value">${escapeText(award.metricLabel)}</span>
+            <span> · ${escapeText(award.map)}</span>
           </div>
         </div>`).join("");
       popup.showModal();

@@ -157,7 +157,7 @@
 }
 
 .award-popup {
-  width: min(560px, calc(100vw - 2rem));
+  width: min(800px, calc(100vw - 2rem));
   max-height: 88vh;
   padding: 0;
   border: 1px solid #385172;
@@ -232,19 +232,21 @@
 }
 
 .award-popup-caption {
-  display: grid;
   min-width: 0;
-  gap: .15rem;
+  overflow-x: auto;
   color: #dce5f1;
   font-size: .8rem;
   line-height: 1.35;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
 }
 
-.award-popup-label {
-  display: inline-block;
-  min-width: 3.5rem;
+.award-popup-placement {
   color: #38e8ff;
+  font-weight: 700;
+}
+
+.award-popup-value {
+  color: #facc15;
   font-weight: 700;
 }
 
