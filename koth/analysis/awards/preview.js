@@ -156,7 +156,12 @@
   let initializedDocument;
   function initializeFrame() {
     const doc = frame.contentDocument;
-    if (!doc || doc.URL.split("#")[0] !== frame.src.split("#")[0] || doc === initializedDocument) return;
+    if (!doc || doc === initializedDocument) return;
+    const actual = new URL(doc.URL);
+    const expected = new URL(frame.src);
+    if (actual.origin !== expected.origin
+      || actual.pathname.replace(/\/index\.html$/, "/") !== expected.pathname.replace(/\/index\.html$/, "/")
+      || actual.search !== expected.search) return;
     initializedDocument = doc;
     initialize().catch(error => {
       console.error("Could not initialize the award badge test:", error);
