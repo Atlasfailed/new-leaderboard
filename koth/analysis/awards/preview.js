@@ -67,7 +67,7 @@
       </div>
       <button type="button" class="award-popup-close" aria-label="Close player badges">×</button>
     </div>
-    <div class="award-popup-grid"></div>`;
+    <div class="award-popup-list"></div>`;
     doc.body.appendChild(popup);
     const close = () => popup.close();
     popup.querySelector(".award-popup-close").addEventListener("click", close);
@@ -88,14 +88,15 @@
         || row.querySelector("[data-user]")?.textContent
         || "Player badges";
       popup.querySelector("#awardPopupRole").textContent = selectedRole(doc) === "kings" ? "Kings" : "Peasants";
-      popup.querySelector(".award-popup-grid").innerHTML = player.map(award =>
+      popup.querySelector(".award-popup-list").innerHTML = player.map(award =>
         `<div class="award-popup-badge" title="${escapeText(`${award.title} · ${award.typeLabel}`)}">
-          <div class="award-popup-place">${escapeText(award.positionLabel)}</div>
           <div class="award-popup-art">${badgeSvg(award)}</div>
           <div class="award-popup-caption">
-            <div class="award-popup-period">${escapeText(award.periodLabel)}</div>
-            <div class="award-popup-name">${escapeText(award.map)} · ${escapeText(award.typeLabel)}</div>
-            <div class="award-popup-value">${escapeText(award.metricLabel)}</div>
+            <div><span class="award-popup-label">Place</span> ${escapeText(award.positionLabel)}</div>
+            <div><span class="award-popup-label">Period</span> ${escapeText(award.periodLabel)}</div>
+            <div><span class="award-popup-label">Metric</span> ${escapeText(award.typeLabel)}</div>
+            <div><span class="award-popup-label">Value</span> ${escapeText(award.metricLabel)}</div>
+            <div><span class="award-popup-label">Map</span> ${escapeText(award.map)}</div>
           </div>
         </div>`).join("");
       popup.showModal();

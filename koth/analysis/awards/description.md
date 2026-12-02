@@ -29,7 +29,7 @@ The private test page embeds the existing leaderboard unchanged and adds:
 
 - a separate Awards column with the first two earned badges;
 - a button to open the player's badge popup;
-- larger badge artwork with placement, period, map, metric, and value;
+- a vertical badge list with placement, period, metric, value, and map;
 - a blank badge area for players who have no awards.
 
 ## Run the private preview

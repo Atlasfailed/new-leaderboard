@@ -62,7 +62,7 @@
 }
 
 .award-popup .badge-svg {
-  width: min(100%, 190px);
+  width: 64px;
 }
 
 .badge-glow {
@@ -157,7 +157,7 @@
 }
 
 .award-popup {
-  width: min(1040px, calc(100vw - 2rem));
+  width: min(560px, calc(100vw - 2rem));
   max-height: 88vh;
   padding: 0;
   border: 1px solid #385172;
@@ -206,10 +206,10 @@
   font-size: 1.25rem;
 }
 
-.award-popup-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 1rem;
+.award-popup-list {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
   max-height: calc(88vh - 75px);
   padding: 1rem;
   overflow-y: auto;
@@ -217,60 +217,35 @@
 
 .award-popup-badge {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  min-height: 310px;
+  gap: 1rem;
   padding: .75rem;
   border: 1px solid #263754;
   border-radius: .85rem;
   background: linear-gradient(145deg, rgb(20 34 55 / 96%), rgb(10 16 29 / 98%));
 }
 
-.award-popup-place {
-  align-self: flex-start;
-  color: currentColor;
-  font-family: "Orbitron", sans-serif;
-  font-size: .7rem;
-  font-weight: 800;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-
 .award-popup-art {
   display: grid;
-  flex: 1;
+  flex: 0 0 64px;
   place-items: center;
-  width: 100%;
-  min-height: 190px;
 }
 
 .award-popup-caption {
   display: grid;
-  width: 100%;
-  gap: .3rem;
-  padding-top: .65rem;
-  border-top: 1px solid #263754;
-  text-align: center;
-}
-
-.award-popup-period {
-  color: #38e8ff;
-  font-family: "Orbitron", sans-serif;
-  font-size: .75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
-.award-popup-name {
+  min-width: 0;
+  gap: .15rem;
   color: #dce5f1;
-  font-size: .72rem;
+  font-size: .8rem;
   line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
-.award-popup-value {
-  color: #facc15;
-  font-size: .85rem;
-  font-weight: 800;
+.award-popup-label {
+  display: inline-block;
+  min-width: 3.5rem;
+  color: #38e8ff;
+  font-weight: 700;
 }
 
 @media (max-width: 720px) {
