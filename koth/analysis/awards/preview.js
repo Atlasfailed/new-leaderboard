@@ -153,7 +153,15 @@
     decorate();
   }
 
-  frame.addEventListener("load", () => initialize().catch(error => {
-    console.error("Could not initialize the award badge test:", error);
-  }));
+  let initializedDocument;
+  function initializeFrame() {
+    const doc = frame.contentDocument;
+    if (!doc || doc.URL.split("#")[0] !== frame.src.split("#")[0] || doc === initializedDocument) return;
+    initializedDocument = doc;
+    initialize().catch(error => {
+      console.error("Could not initialize the award badge test:", error);
+    });
+  }
+  frame.addEventListener("load", initializeFrame);
+  if (frame.contentDocument?.readyState === "complete") initializeFrame();
 })();
