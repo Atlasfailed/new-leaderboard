@@ -1,0 +1,55 @@
+name: Deploy KOTH Awards Preview
+
+on:
+  push:
+    branches:
+      - koth-awards-preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: koth-awards-preview
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: koth
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      PROJECT_NAME: allreasonnologic-koth-awards-97d135a8
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: koth/package-lock.json
+
+      - run: npm ci
+
+      - name: Prepare preview with the live data endpoint
+        run: |
+          mkdir -p "$RUNNER_TEMP/koth-awards-preview/site" "$RUNNER_TEMP/koth-awards-preview/analysis/awards"
+          cp -R site/. "$RUNNER_TEMP/koth-awards-preview/site/"
+          cp analysis/awards/index.html analysis/awards/awards.js analysis/awards/preview.js analysis/awards/preview.css "$RUNNER_TEMP/koth-awards-preview/analysis/awards/"
+          printf '%s\n' '/site/data/rankings.json https://allreasonnologic-koth-data.pages.dev/rankings/v1.json 302' > "$RUNNER_TEMP/koth-awards-preview/_redirects"
+          printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > "$RUNNER_TEMP/koth-awards-preview/_headers"
+
+      - name: Create the separate preview project if needed
+        run: |
+          npx --no-install wrangler pages project list --json > "$RUNNER_TEMP/koth-pages-projects.json"
+          if ! jq -e --arg name "$PROJECT_NAME" 'any(.[]; .["Project Name"] == $name)' "$RUNNER_TEMP/koth-pages-projects.json" >/dev/null; then
+            npx --no-install wrangler pages project create "$PROJECT_NAME" --production-branch=koth-awards-preview
+          fi
+
+      - name: Deploy preview
+        run: npx --no-install wrangler pages deploy "$RUNNER_TEMP/koth-awards-preview" --project-name="$PROJECT_NAME" --branch=koth-awards-preview --commit-dirty=true

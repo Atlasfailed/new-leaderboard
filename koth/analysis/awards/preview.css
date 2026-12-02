@@ -1,0 +1,280 @@
+.award-inline-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 76px;
+  height: 20px;
+  gap: 2px;
+}
+
+.award-inline-button,
+.award-more-button {
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.award-inline-button {
+  width: 18px;
+  height: 21px;
+}
+
+.award-inline-button:hover .badge-svg {
+  filter: drop-shadow(0 0 7px currentColor);
+  transform: translateY(-2px);
+}
+
+.award-more-button {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 .28rem;
+  border: 1px solid rgb(0 229 255 / 42%);
+  border-radius: 999px;
+  background: rgb(0 229 255 / 9%);
+  color: #38e8ff;
+  font-size: .58rem;
+  font-weight: 800;
+}
+
+.award-more-button:hover {
+  background: #00e5ff;
+  color: #041018;
+}
+
+.badge-svg {
+  width: 18px;
+  transition: filter .16s ease, transform .16s ease;
+}
+
+.awards-heading,
+.awards-cell {
+  width: 88px;
+  min-width: 88px;
+  text-align: center !important;
+}
+
+#playersWrap td.awards-cell {
+  height: 33px;
+  padding-block: 4px;
+}
+
+.award-popup .badge-svg {
+  width: min(100%, 190px);
+}
+
+.badge-glow {
+  fill: currentColor;
+  opacity: .16;
+}
+
+.badge-frame {
+  stroke: currentColor;
+  stroke-width: 9;
+  stroke-linejoin: round;
+}
+
+.badge-face {
+  fill: #0b1423;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.badge-gold {
+  color: #facc15;
+}
+
+.badge-silver {
+  color: #dce6f2;
+}
+
+.badge-bronze {
+  color: #d97706;
+}
+
+.map-lens {
+  fill: #08101d;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.map-ring,
+.map-core,
+.map-emblem path {
+  fill: none;
+  stroke: #00e5ff;
+  stroke-width: 2;
+}
+
+.map-core {
+  fill: rgb(0 229 255 / 23%);
+}
+
+.dashed {
+  stroke-dasharray: 6 4;
+}
+
+.type-mark {
+  stroke: #f8fafc;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.type-mark.filled,
+.type-core {
+  fill: currentColor;
+}
+
+.topper path {
+  fill: currentColor;
+  stroke: #09101c;
+  stroke-width: 2;
+}
+
+.topper rect {
+  fill: #09101c;
+}
+
+.topper-jester path {
+  fill: #38bdf8;
+}
+
+.banner path {
+  fill: #0b1423;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.banner text {
+  fill: currentColor;
+  font-family: "Orbitron", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.award-popup {
+  width: min(1040px, calc(100vw - 2rem));
+  max-height: 88vh;
+  padding: 0;
+  border: 1px solid #385172;
+  border-radius: 1rem;
+  background: #080c14;
+  color: #f1f5f9;
+  box-shadow: 0 30px 100px rgb(0 0 0 / 70%);
+}
+
+.award-popup::backdrop {
+  background: rgb(2 6 12 / 82%);
+  backdrop-filter: blur(7px);
+}
+
+.award-popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #263754;
+}
+
+.award-popup-header h2 {
+  margin: 0;
+}
+
+.award-popup-role {
+  margin-bottom: .2rem;
+  color: #38e8ff;
+  font-family: "Orbitron", sans-serif;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.award-popup-close {
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid #263754;
+  border-radius: .5rem;
+  background: #0e1626;
+  color: #f1f5f9;
+  cursor: pointer;
+  font-size: 1.25rem;
+}
+
+.award-popup-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1rem;
+  max-height: calc(88vh - 75px);
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.award-popup-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 310px;
+  padding: .75rem;
+  border: 1px solid #263754;
+  border-radius: .85rem;
+  background: linear-gradient(145deg, rgb(20 34 55 / 96%), rgb(10 16 29 / 98%));
+}
+
+.award-popup-place {
+  align-self: flex-start;
+  color: currentColor;
+  font-family: "Orbitron", sans-serif;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.award-popup-art {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  width: 100%;
+  min-height: 190px;
+}
+
+.award-popup-caption {
+  display: grid;
+  width: 100%;
+  gap: .3rem;
+  padding-top: .65rem;
+  border-top: 1px solid #263754;
+  text-align: center;
+}
+
+.award-popup-period {
+  color: #38e8ff;
+  font-family: "Orbitron", sans-serif;
+  font-size: .75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.award-popup-name {
+  color: #dce5f1;
+  font-size: .72rem;
+  line-height: 1.35;
+}
+
+.award-popup-value {
+  color: #facc15;
+  font-size: .85rem;
+  font-weight: 800;
+}
+
+@media (max-width: 720px) {
+  .award-inline-list {
+    min-width: 72px;
+  }
+}
