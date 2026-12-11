@@ -66,7 +66,7 @@ if (typeof document !== "undefined") {
           list.append(item);
         }
       }
-      status.textContent = `Frozen through ${new Date(view.cutoff).toISOString().slice(0, 16).replace("T", " ")} UTC`;
+      status.textContent = "";
     } catch (error) {
       console.error("Could not load award overlay:", error);
       status.textContent = `Awards unavailable: ${error.message}`;
