@@ -35,7 +35,6 @@
       </div>
       <button type="button" class="award-popup-close" aria-label="Close player badges">×</button>
     </div>
-    <p>All-time badges are fixed based on games through 6 December 2026, 23:59 UTC.</p>
     <div class="award-popup-list"></div>`;
     doc.body.appendChild(popup);
     const close = () => popup.close();
