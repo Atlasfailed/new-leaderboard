@@ -14,6 +14,10 @@
   ];
   const POSITIONS = ["1st", "2nd", "3rd"];
   const AWARD_YEAR = "2026";
+  function formatAwardValue(award, formatScore) {
+    return award.type === "peak_score" ? formatScore(award.value) : String(award.value);
+  }
+
   function badgeSvg(award) {
     const escapeText = value => String(value).replace(/[&<>"']/g, character => ({
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
@@ -217,5 +221,5 @@
     return players;
   }
 
-  return { AWARD_TYPES, AWARD_YEAR, ROLES, awardsByPlayer, badgeSvg, buildAwards, cumulativeRows };
+  return { AWARD_TYPES, AWARD_YEAR, ROLES, awardsByPlayer, badgeSvg, buildAwards, cumulativeRows, formatAwardValue };
 });

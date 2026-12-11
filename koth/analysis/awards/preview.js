@@ -62,7 +62,9 @@
           <div class="award-popup-caption">
             <span class="award-popup-placement">${escapeText(award.positionLabel.replace(" Place", ""))}</span>
             <span> · ${escapeText(award.periodLabel)} · ${escapeText(award.typeLabel)} · </span>
-            <span class="award-popup-value">${escapeText(award.metricLabel)}</span>
+            <span class="award-popup-value">${escapeText(award.type === "peak_score"
+    ? `${Awards.formatAwardValue(award, doc.defaultView.formatScore)} Peak`
+    : award.metricLabel)}</span>
             <span> · ${escapeText(award.map)}</span>
           </div>
         </div>`).join("");

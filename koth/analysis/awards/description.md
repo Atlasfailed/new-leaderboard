@@ -32,6 +32,8 @@ Open `analysis/awards/overlays.html` on the test site for separate Peak Score
 and Most Games Played links for All Maps and each map. Each overlay shows the
 top three Kings and Peasants from the same frozen snapshot as the badges.
 Each winner row includes its matching placement, role, map and metric badge.
+Peak values use the same display scale and two-decimal formatting as the
+leaderboard. The underlying frozen award rankings and values are unchanged.
 Use a transparent OBS Browser Source at 720 x 220. Append `&layout=stacked`
 for 360 x 380, or `&scale=2` and double both dimensions.
 

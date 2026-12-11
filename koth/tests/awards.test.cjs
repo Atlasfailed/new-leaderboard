@@ -1,8 +1,9 @@
 const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
 const { test } = require("node:test");
-const { AWARD_TYPES, AWARD_YEAR, awardsByPlayer, buildAwards, cumulativeRows } = require("../analysis/awards/awards.js");
+const { AWARD_TYPES, AWARD_YEAR, awardsByPlayer, buildAwards, cumulativeRows, formatAwardValue } = require("../analysis/awards/awards.js");
 const { awardOverlayView } = require("../analysis/awards/overlay.js");
+const vm = require("node:vm");
 
 const rankings = JSON.parse(readFileSync(`${__dirname}/../site/data/rankings.json`, "utf8"));
 
@@ -152,6 +153,14 @@ test("frozen launch snapshot contains all-time awards only", () => {
   }
   assert.equal(groups.size, 16);
   assert.ok([...groups.values()].every(positions => positions.join(",") === "1,2,3"));
+});
+
+test("peak awards use leaderboard score formatting while game counts stay unchanged", () => {
+  const ratings = vm.createContext({});
+  vm.runInContext(readFileSync(`${__dirname}/../site/assets/ratings.js`, "utf8"), ratings);
+  const formatScore = vm.runInContext("formatScore", ratings);
+  assert.equal(formatAwardValue({ type: "peak_score", value: 1696.7 }, formatScore), "38.02");
+  assert.equal(formatAwardValue({ type: "games_played", value: 105 }, formatScore), "105");
 });
 
 test("award overlays show the frozen top three for both roles in each category and map", () => {

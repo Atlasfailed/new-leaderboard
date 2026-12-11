@@ -55,7 +55,7 @@ if (typeof document !== "undefined") {
           item.append(badge);
           for (const [className, value] of [
             ["name", award.player.name],
-            ["score", view.category === "peak_score" ? award.value.toFixed(1) : award.value],
+            ["score", Awards.formatAwardValue(award, formatScore)],
           ]) {
             const span = document.createElement("span");
             span.className = className;
