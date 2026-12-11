@@ -2,6 +2,7 @@ const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
 const { test } = require("node:test");
 const { AWARD_TYPES, AWARD_YEAR, awardsByPlayer, buildAwards, cumulativeRows } = require("../analysis/awards/awards.js");
+const { awardOverlayView } = require("../analysis/awards/overlay.js");
 
 const rankings = JSON.parse(readFileSync(`${__dirname}/../site/data/rankings.json`, "utf8"));
 
@@ -133,4 +134,43 @@ test("badges are indexed per role and player for compact leaderboard previews", 
   if (firstSpecificMap >= 0) {
     assert.ok(playerAwards.slice(0, firstSpecificMap).every(item => item.map === "All Maps"));
   }
+});
+
+test("frozen launch snapshot contains all-time awards only", () => {
+  const snapshot = JSON.parse(readFileSync(`${__dirname}/../analysis/awards/snapshot.json`, "utf8"));
+  assert.equal(snapshot.cutoff, "2026-12-06T23:59:59Z");
+  assert.ok(Date.parse(snapshot.sourceGeneratedAt) <= Date.parse(snapshot.cutoff));
+  assert.equal(snapshot.awards.length, 48);
+  assert.deepEqual([...new Set(snapshot.awards.map(award => award.type))].sort(), ["games_played", "peak_score"]);
+  assert.ok(snapshot.awards.every(award =>
+    award.period === "all_time" && award.player.user_id && Number.isFinite(award.value)));
+  const groups = new Map();
+  for (const award of snapshot.awards) {
+    const key = `${award.map}:${award.role}:${award.type}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(award.position);
+  }
+  assert.equal(groups.size, 16);
+  assert.ok([...groups.values()].every(positions => positions.join(",") === "1,2,3"));
+});
+
+test("award overlays show the frozen top three for both roles in each category and map", () => {
+  const snapshot = JSON.parse(readFileSync(`${__dirname}/../analysis/awards/snapshot.json`, "utf8"));
+  for (const map of ["All Maps", "Claymore", "Raptor Crater", "Throne"]) {
+    for (const category of ["peak_score", "games_played"]) {
+      const query = new URLSearchParams({ map, category, layout: "stacked", scale: "2" });
+      const view = awardOverlayView(snapshot, `?${query}`);
+      assert.equal(view.layout, "stacked");
+      assert.equal(view.scale, 2);
+      for (const role of ["kings", "peasants"]) {
+        assert.deepEqual(view.players[role], snapshot.awards.filter(award =>
+          award.map === map && award.type === category && award.role === role && award.period === "all_time"));
+        assert.deepEqual(view.players[role].map(award => award.position), [1, 2, 3]);
+      }
+    }
+  }
+  assert.throws(() => awardOverlayView(snapshot, "?category=unknown"), /category/);
+  assert.throws(() => awardOverlayView(snapshot, "?map=unknown"), /awards/);
+  assert.throws(() => awardOverlayView(snapshot, "?scale=5"), /Scale/);
+  assert.throws(() => awardOverlayView({ ...snapshot, awards: [] }, ""), /awards/);
 });

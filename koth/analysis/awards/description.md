@@ -6,14 +6,17 @@
 - Scope: All Maps, Claymore, Throne, and Raptor Crater
 - Placement: 1st, 2nd, and 3rd
 
-## Implemented awards
+## Frozen test awards
 
-- **2026 Leaderboard Position**: 1st, 2nd, and 3rd place on the 2026 leaderboard, for All Maps and each map.
-- **2026 Score Change**: largest positive Score gain during 2026, for All Maps and each map.
-- **2026 Peak Score**: highest post-game Score reached during 2026, for All Maps and each map.
-- **2026 Most Games Played**: most accepted games played during 2026, for All Maps and each map.
-- **All-Time Peak Score through 2026**: highest post-game Score from completed years through 2026.
-- **All-Time Most Games Played through 2026**: accepted games summed only through 2026.
+- **All-Time Peak Score**: highest post-game Score from years through 2026.
+- **All-Time Most Games Played**: accepted games summed through 2026.
+
+The test page shows only these all-time awards, using games started through
+6 December 2026, 23:59 UTC. `snapshot.json` freezes the winners and values;
+subsequent updates to the leaderboard do not change the badges. The snapshot
+was generated from the live rankings published on 6 December at 14:15:44 UTC.
+The replay API was checked for additional qualifying games on 6 December.
+This is not a year-end 2026 snapshot.
 
 Badge titles use the plain format:
 
@@ -21,7 +24,16 @@ Badge titles use the plain format:
 
 The preview intentionally does not include Clean Sheet badges or custom lore names.
 
-Incomplete 2027 data is not used for 2026 badges or the current all-time award set.
+No later games or 2027 data are used in the frozen award set.
+
+## Stream overlays
+
+Open `analysis/awards/overlays.html` on the test site for separate Peak Score
+and Most Games Played links for All Maps and each map. Each overlay shows the
+top three Kings and Peasants from the same frozen snapshot as the badges.
+Each winner row includes its matching placement, role, map and metric badge.
+Use a transparent OBS Browser Source at 720 x 220. Append `&layout=stacked`
+for 360 x 380, or `&scale=2` and double both dimensions.
 
 ## Leaderboard test page
 
@@ -42,7 +54,7 @@ npm run preview-awards
 
 Then open `http://localhost:4175/analysis/awards/`.
 
-The local preview reads `site/data/rankings.json`. The separate online preview
-redirects that path to the same live rankings data as the public leaderboard.
-Its URL is unlisted, not access-protected. Results are provisional until 2026
-is complete. The public leaderboard is unchanged.
+The local leaderboard reads `site/data/rankings.json`. The separate online
+preview redirects that path to the same live rankings data as the public
+leaderboard. Both read badges from the frozen `snapshot.json`. The online URL
+is unlisted, not access-protected. The public leaderboard is unchanged.

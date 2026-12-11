@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/koth-awards-preview/site" "$RUNNER_TEMP/koth-awards-preview/analysis/awards"
           cp -R site/. "$RUNNER_TEMP/koth-awards-preview/site/"
-          cp analysis/awards/index.html analysis/awards/awards.js analysis/awards/preview.js analysis/awards/preview.css "$RUNNER_TEMP/koth-awards-preview/analysis/awards/"
+          cp analysis/awards/index.html analysis/awards/awards.js analysis/awards/preview.js analysis/awards/preview.css analysis/awards/snapshot.json analysis/awards/overlay.html analysis/awards/overlay.js analysis/awards/overlays.html "$RUNNER_TEMP/koth-awards-preview/analysis/awards/"
           printf '%s\n' '/site/data/rankings.json https://allreasonnologic-koth-data.pages.dev/rankings/v1.json 302' > "$RUNNER_TEMP/koth-awards-preview/_redirects"
           printf '/*\n  X-Robots-Tag: noindex, nofollow\n' > "$RUNNER_TEMP/koth-awards-preview/_headers"
 

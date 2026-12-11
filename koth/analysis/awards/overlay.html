@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KOTH Awards - Top 3</title>
+    <link rel="stylesheet" href="../../site/assets/overlay.css">
+    <link rel="stylesheet" href="preview.css">
+    <style>
+      .player { grid-template-columns: 24px 25px minmax(0, 1fr) 56px; gap: 5px; }
+      .player .badge-svg { display: block; width: 25px; height: 29px; }
+    </style>
+    <script src="awards.js?v=2" defer></script>
+    <script src="overlay.js?v=2" defer></script>
+  </head>
+  <body>
+    <main class="overlay" id="overlay" aria-label="KOTH all-time award winners">
+      <header class="masthead">
+        <div class="brand"><img src="../../site/assets/logo.jpg" alt="">KOTH <span>AWARDS TOP 3</span></div>
+        <span class="scope" id="scope">Loading awards</span>
+      </header>
+      <div class="cards">
+        <section class="card kings" aria-labelledby="kingsTitle">
+          <header class="card-heading"><h1 id="kingsTitle">Kings</h1><span class="metric"></span></header>
+          <ol id="kings" aria-label="Top Kings"></ol>
+        </section>
+        <section class="card peasants" aria-labelledby="peasantsTitle">
+          <header class="card-heading"><h1 id="peasantsTitle">Peasants</h1><span class="metric"></span></header>
+          <ol id="peasants" aria-label="Top Peasants"></ol>
+        </section>
+      </div>
+      <footer>
+        <span id="status" role="status">Loading frozen awards...</span>
+        <span class="community">ALLREASONNOLOGIC</span>
+      </footer>
+      <noscript>JavaScript is required to load the awards.</noscript>
+    </main>
+  </body>
+</html>
