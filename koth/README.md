@@ -46,6 +46,7 @@ The YouTube embed uses the channel's uploads playlist, which lists the newest up
 
 - Every Sunday since 2024-09-01 is scanned through `https://api.bar-rts.com/replays?date=YYYY-MM-DD`.
 - A replay counts when it has two teams, no bots, an API game duration strictly longer than 10 minutes (`durationMs > 600000`), one winner, exactly one team with a handicap bonus (the Kings, not the larger team), and an organizer as player or spectator. Exactly 10:00 is excluded. The duration rule applies to new scans and cache-only rebuilds, before fitting models or calculating ratings and statistics; shorter cached records are preserved but not rated.
+- Two manually approved one-off exceptions (`626d1e6b3a74dbfbcdcd630fdc1447bc` and `91be026be730f462ba29f038bc09e289`) have a 40% handicap on the smaller Kings team and a 5% or 20% handicap on one Peasant. These exceptions do not change the general classifier rule.
 - Only compact per-game data is kept in `pipeline/reference/custom_games.json` (map, length, winner, bonus, players with country and OpenSkill). Rejected replay ids are kept too, so nothing is downloaded twice. Each run re-scans the last 14 days.
 - Kings who stop playing at or before five minutes of simulation time are excluded
   from team calculations and receive no personal game or rating change.
