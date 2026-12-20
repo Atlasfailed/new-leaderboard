@@ -82,7 +82,7 @@ test("players ranked first in a division receive the corresponding placement bad
   assert.equal(placement.metricLabel, "Rank #1");
 });
 
-test("all-time awards are rebuilt only from years completed through the award year", () => {
+test("completed-year awards ignore additional yearly periods", () => {
   const scope = rankings.mapRankings["Claymore"].rankings.kings;
   const completed = cumulativeRows(scope, ["2024", "2025", "2026"]);
   const twig = completed.find(row => row.name === "Twig");
@@ -121,6 +121,28 @@ test("all-time awards are rebuilt only from years completed through the award ye
   const completedAwards = buildAwards(rankings).filter(award => award.period !== "2027");
   const futureAwards = buildAwards(future).filter(award => award.period !== "2027");
   assert.deepEqual(futureAwards, completedAwards);
+});
+
+test("all-time peak awards use all-time scores, not the highest yearly score", () => {
+  const yearly = [
+    { user_id: 1, name: "First", rank: 1, score: 100, peak: 100, games: 5, wins: 3, losses: 2, starting_score: 90 },
+    { user_id: 2, name: "Second", rank: 2, score: 90, peak: 90, games: 4, wins: 2, losses: 2, starting_score: 80 },
+  ];
+  const all = [{ ...yearly[0], peak: 110 }, { ...yearly[1], peak: 120 }];
+  const scopes = Object.fromEntries(["kings", "peasants"].map(role => [role, { "2026": yearly, all }]));
+  const data = { periods: [{ id: "2026" }], rankings: scopes, mapRankings: {} };
+  const peak = buildAwards(data).filter(award =>
+    award.role === "peasants" && award.type === "peak_score" && award.period === "all_time");
+  assert.deepEqual(peak.map(award => [award.player.name, award.value]), [["Second", 120], ["First", 110]]);
+});
+
+test("HotPotato holds the frozen Raptor Crater Peasants bronze peak award", () => {
+  const snapshot = JSON.parse(readFileSync(`${__dirname}/../analysis/awards/snapshot.json`, "utf8"));
+  const bronze = snapshot.awards.find(award =>
+    award.map === "Raptor Crater" && award.role === "peasants"
+    && award.type === "peak_score" && award.position === 3);
+  assert.equal(bronze.player.user_id, 105750);
+  assert.equal(bronze.value, 1342.7);
 });
 
 test("badges are indexed per role and player for compact leaderboard previews", () => {

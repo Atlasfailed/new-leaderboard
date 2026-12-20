@@ -8,7 +8,7 @@
 
 ## Frozen test awards
 
-- **All-Time Peak Score**: highest post-game Score from years through 2026.
+- **All-Time Peak Score**: highest post-game Score on the all-time leaderboard.
 - **All-Time Most Games Played**: accepted games summed through 2026.
 
 The test page shows only these all-time awards, using games started through
