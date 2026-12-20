@@ -172,7 +172,8 @@ these links preserve only the selected main tab.
 
 Frozen all-time award badges appear beside players on the Kings and Peasants
 leaderboards. They use the snapshot in `site/awards/snapshot.json`, not the live
-rankings; yearly awards are not displayed. The
+rankings; peak awards use the all-time leaderboard's peak scores, and yearly
+awards are not displayed. The
 [all-time award overlay links](https://allreasonnologic-koth.pages.dev/awards/overlays.html)
 show the same winners.
 

@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
 const { test } = require("node:test");
-const { awardsByPlayer } = require("../site/awards/awards.js");
+const { awardsByPlayer, buildAwards } = require("../site/awards/awards.js");
 const { awardOverlayView } = require("../site/awards/overlay.js");
 
 const snapshot = JSON.parse(readFileSync(`${__dirname}/../site/awards/snapshot.json`, "utf8"));
@@ -32,4 +32,31 @@ test("each award overlay shows the frozen top three for both roles", () => {
       }
     }
   }
+});
+
+test("all-time peak awards use all-time scores, not the highest yearly score", () => {
+  const yearly = [
+    { user_id: 1, name: "First", rank: 1, score: 100, peak: 100, games: 5, wins: 3, losses: 2, starting_score: 90 },
+    { user_id: 2, name: "Second", rank: 2, score: 90, peak: 90, games: 4, wins: 2, losses: 2, starting_score: 80 },
+  ];
+  const all = [
+    { ...yearly[0], peak: 110 },
+    { ...yearly[1], peak: 120 },
+  ];
+  const rankings = Object.fromEntries(["kings", "peasants"].map(role => [role, { "2026": yearly, all }]));
+  const data = { periods: [{ id: "2026" }], rankings, mapRankings: {} };
+  const awards = buildAwards(data);
+  const peak = awards.filter(award =>
+    award.role === "peasants" && award.type === "peak_score" && award.period === "all_time");
+  assert.deepEqual(peak.map(award => [award.player.name, award.value]), [["Second", 120], ["First", 110]]);
+  delete data.rankings.peasants.all;
+  assert.throws(() => buildAwards(data), /Missing peasants All Time rankings/);
+});
+
+test("HotPotato holds the frozen Raptor Crater Peasants bronze peak award", () => {
+  const bronze = snapshot.awards.find(award =>
+    award.map === "Raptor Crater" && award.role === "peasants"
+    && award.type === "peak_score" && award.position === 3);
+  assert.equal(bronze.player.user_id, 105750);
+  assert.equal(bronze.value, 1342.7);
 });

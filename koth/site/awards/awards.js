@@ -145,7 +145,9 @@
         for (const type of awardKinds) {
           const rows = type.period === "year"
             ? scope.rankings?.[role.id]?.[year]
-            : cumulativeRows(scope.rankings?.[role.id], completedYears);
+            : type.id === "peak_score"
+              ? scope.rankings?.[role.id]?.all
+              : cumulativeRows(scope.rankings?.[role.id], completedYears);
           if (!Array.isArray(rows)) {
             throw new Error(`Missing ${role.id} ${type.periodLabel} rankings for ${map}.`);
           }
