@@ -1,0 +1,967 @@
+{
+  "cutoff": "2026-12-06T23:59:59Z",
+  "sourceGeneratedAt": "2026-12-06T14:15:44+00:00",
+  "sourceGameCount": 425,
+  "awards": [
+    {
+      "id": "kings_All Maps_peak_score_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "All Maps",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - All Maps - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 1615.5,
+      "metricLabel": "1615.5 Peak"
+    },
+    {
+      "id": "kings_All Maps_peak_score_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "All Maps",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - All Maps - All Time",
+      "player": {
+        "user_id": 78506,
+        "name": "Twig"
+      },
+      "value": 1579.8,
+      "metricLabel": "1579.8 Peak"
+    },
+    {
+      "id": "kings_All Maps_peak_score_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "All Maps",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - All Maps - All Time",
+      "player": {
+        "user_id": 190759,
+        "name": "[Cookie]Mazza"
+      },
+      "value": 1522.4,
+      "metricLabel": "1522.4 Peak"
+    },
+    {
+      "id": "kings_All Maps_games_played_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "All Maps",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - All Maps - All Time",
+      "player": {
+        "user_id": 136110,
+        "name": "TANKTOM"
+      },
+      "value": 109,
+      "metricLabel": "109 Games"
+    },
+    {
+      "id": "kings_All Maps_games_played_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "All Maps",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - All Maps - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 106,
+      "metricLabel": "106 Games"
+    },
+    {
+      "id": "kings_All Maps_games_played_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "All Maps",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - All Maps - All Time",
+      "player": {
+        "user_id": 78506,
+        "name": "Twig"
+      },
+      "value": 105,
+      "metricLabel": "105 Games"
+    },
+    {
+      "id": "peasants_All Maps_peak_score_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "All Maps",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - All Maps - All Time",
+      "player": {
+        "user_id": 78506,
+        "name": "Twig"
+      },
+      "value": 1696.7,
+      "metricLabel": "1696.7 Peak"
+    },
+    {
+      "id": "peasants_All Maps_peak_score_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "All Maps",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - All Maps - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 1629,
+      "metricLabel": "1629.0 Peak"
+    },
+    {
+      "id": "peasants_All Maps_peak_score_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "All Maps",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - All Maps - All Time",
+      "player": {
+        "user_id": 113844,
+        "name": "Chronographer"
+      },
+      "value": 1553.5,
+      "metricLabel": "1553.5 Peak"
+    },
+    {
+      "id": "peasants_All Maps_games_played_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "All Maps",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - All Maps - All Time",
+      "player": {
+        "user_id": 331212,
+        "name": "Ligerion"
+      },
+      "value": 198,
+      "metricLabel": "198 Games"
+    },
+    {
+      "id": "peasants_All Maps_games_played_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "All Maps",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - All Maps - All Time",
+      "player": {
+        "user_id": 1220,
+        "name": "Scarv"
+      },
+      "value": 179,
+      "metricLabel": "179 Games"
+    },
+    {
+      "id": "peasants_All Maps_games_played_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "All Maps",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - All Maps - All Time",
+      "player": {
+        "user_id": 233755,
+        "name": "PsychoPewPew"
+      },
+      "value": 167,
+      "metricLabel": "167 Games"
+    },
+    {
+      "id": "kings_Claymore_peak_score_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Claymore",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Claymore - All Time",
+      "player": {
+        "user_id": 78506,
+        "name": "Twig"
+      },
+      "value": 1405.6,
+      "metricLabel": "1405.6 Peak"
+    },
+    {
+      "id": "kings_Claymore_peak_score_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Claymore",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Claymore - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 1381,
+      "metricLabel": "1381.0 Peak"
+    },
+    {
+      "id": "kings_Claymore_peak_score_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Claymore",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Claymore - All Time",
+      "player": {
+        "user_id": 323367,
+        "name": "OUDLES"
+      },
+      "value": 1331.6,
+      "metricLabel": "1331.6 Peak"
+    },
+    {
+      "id": "kings_Claymore_games_played_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Claymore",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Claymore - All Time",
+      "player": {
+        "user_id": 78506,
+        "name": "Twig"
+      },
+      "value": 48,
+      "metricLabel": "48 Games"
+    },
+    {
+      "id": "kings_Claymore_games_played_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Claymore",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Claymore - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 35,
+      "metricLabel": "35 Games"
+    },
+    {
+      "id": "kings_Claymore_games_played_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Claymore",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Claymore - All Time",
+      "player": {
+        "user_id": 262633,
+        "name": "[Cookie]Ollie"
+      },
+      "value": 33,
+      "metricLabel": "33 Games"
+    },
+    {
+      "id": "peasants_Claymore_peak_score_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Claymore",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Claymore - All Time",
+      "player": {
+        "user_id": 78506,
+        "name": "Twig"
+      },
+      "value": 1328.2,
+      "metricLabel": "1328.2 Peak"
+    },
+    {
+      "id": "peasants_Claymore_peak_score_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Claymore",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Claymore - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 1268.5,
+      "metricLabel": "1268.5 Peak"
+    },
+    {
+      "id": "peasants_Claymore_peak_score_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Claymore",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Claymore - All Time",
+      "player": {
+        "user_id": 201162,
+        "name": "taxman"
+      },
+      "value": 1267.8,
+      "metricLabel": "1267.8 Peak"
+    },
+    {
+      "id": "peasants_Claymore_games_played_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Claymore",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Claymore - All Time",
+      "player": {
+        "user_id": 201162,
+        "name": "taxman"
+      },
+      "value": 30,
+      "metricLabel": "30 Games"
+    },
+    {
+      "id": "peasants_Claymore_games_played_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Claymore",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Claymore - All Time",
+      "player": {
+        "user_id": 233755,
+        "name": "PsychoPewPew"
+      },
+      "value": 29,
+      "metricLabel": "29 Games"
+    },
+    {
+      "id": "peasants_Claymore_games_played_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Claymore",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Claymore - All Time",
+      "player": {
+        "user_id": 91234,
+        "name": "Doushibag"
+      },
+      "value": 27,
+      "metricLabel": "27 Games"
+    },
+    {
+      "id": "kings_Raptor Crater_peak_score_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Raptor Crater",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 105750,
+        "name": "HotPotato"
+      },
+      "value": 1380.4,
+      "metricLabel": "1380.4 Peak"
+    },
+    {
+      "id": "kings_Raptor Crater_peak_score_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Raptor Crater",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 132545,
+        "name": "Praedyth"
+      },
+      "value": 1343.6,
+      "metricLabel": "1343.6 Peak"
+    },
+    {
+      "id": "kings_Raptor Crater_peak_score_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Raptor Crater",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 29003,
+        "name": "orattab"
+      },
+      "value": 1336.4,
+      "metricLabel": "1336.4 Peak"
+    },
+    {
+      "id": "kings_Raptor Crater_games_played_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Raptor Crater",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 136110,
+        "name": "TANKTOM"
+      },
+      "value": 43,
+      "metricLabel": "43 Games"
+    },
+    {
+      "id": "kings_Raptor Crater_games_played_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Raptor Crater",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 336365,
+        "name": "Rosie"
+      },
+      "value": 32,
+      "metricLabel": "32 Games"
+    },
+    {
+      "id": "kings_Raptor Crater_games_played_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Raptor Crater",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 91234,
+        "name": "Doushibag"
+      },
+      "value": 31,
+      "metricLabel": "31 Games"
+    },
+    {
+      "id": "peasants_Raptor Crater_peak_score_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Raptor Crater",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 285996,
+        "name": "FishouseMike"
+      },
+      "value": 1374.5,
+      "metricLabel": "1374.5 Peak"
+    },
+    {
+      "id": "peasants_Raptor Crater_peak_score_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Raptor Crater",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 367700,
+        "name": "[NOOT]IKILLU4FUN"
+      },
+      "value": 1362.6,
+      "metricLabel": "1362.6 Peak"
+    },
+    {
+      "id": "peasants_Raptor Crater_peak_score_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Raptor Crater",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 150828,
+        "name": "kejda"
+      },
+      "value": 1327.5,
+      "metricLabel": "1327.5 Peak"
+    },
+    {
+      "id": "peasants_Raptor Crater_games_played_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Raptor Crater",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 31531,
+        "name": "Rhodry"
+      },
+      "value": 92,
+      "metricLabel": "92 Games"
+    },
+    {
+      "id": "peasants_Raptor Crater_games_played_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Raptor Crater",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 331212,
+        "name": "Ligerion"
+      },
+      "value": 82,
+      "metricLabel": "82 Games"
+    },
+    {
+      "id": "peasants_Raptor Crater_games_played_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Raptor Crater",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Raptor Crater - All Time",
+      "player": {
+        "user_id": 315457,
+        "name": "Robthemadman"
+      },
+      "value": 82,
+      "metricLabel": "82 Games"
+    },
+    {
+      "id": "kings_Throne_peak_score_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Throne",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Throne - All Time",
+      "player": {
+        "user_id": 190759,
+        "name": "[Cookie]Mazza"
+      },
+      "value": 1315.2,
+      "metricLabel": "1315.2 Peak"
+    },
+    {
+      "id": "kings_Throne_peak_score_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Throne",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Throne - All Time",
+      "player": {
+        "user_id": 370202,
+        "name": "PlatinumBlonde"
+      },
+      "value": 1266.4,
+      "metricLabel": "1266.4 Peak"
+    },
+    {
+      "id": "kings_Throne_peak_score_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Throne",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Throne - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 1261,
+      "metricLabel": "1261.0 Peak"
+    },
+    {
+      "id": "kings_Throne_games_played_all_time_1",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Throne",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Throne - All Time",
+      "player": {
+        "user_id": 214246,
+        "name": "[Cookie]DUFFY"
+      },
+      "value": 30,
+      "metricLabel": "30 Games"
+    },
+    {
+      "id": "kings_Throne_games_played_all_time_2",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Throne",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Throne - All Time",
+      "player": {
+        "user_id": 262633,
+        "name": "[Cookie]Ollie"
+      },
+      "value": 29,
+      "metricLabel": "29 Games"
+    },
+    {
+      "id": "kings_Throne_games_played_all_time_3",
+      "role": "kings",
+      "roleLabel": "Kings",
+      "map": "Throne",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Throne - All Time",
+      "player": {
+        "user_id": 136110,
+        "name": "TANKTOM"
+      },
+      "value": 26,
+      "metricLabel": "26 Games"
+    },
+    {
+      "id": "peasants_Throne_peak_score_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Throne",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Throne - All Time",
+      "player": {
+        "user_id": 190759,
+        "name": "[Cookie]Mazza"
+      },
+      "value": 1385.6,
+      "metricLabel": "1385.6 Peak"
+    },
+    {
+      "id": "peasants_Throne_peak_score_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Throne",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Throne - All Time",
+      "player": {
+        "user_id": 331212,
+        "name": "Ligerion"
+      },
+      "value": 1343.6,
+      "metricLabel": "1343.6 Peak"
+    },
+    {
+      "id": "peasants_Throne_peak_score_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Throne",
+      "type": "peak_score",
+      "typeLabel": "All-Time Peak Score",
+      "description": "Highest post-game Score reached through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Throne - All Time",
+      "player": {
+        "user_id": 233755,
+        "name": "PsychoPewPew"
+      },
+      "value": 1339.1,
+      "metricLabel": "1339.1 Peak"
+    },
+    {
+      "id": "peasants_Throne_games_played_all_time_1",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Throne",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 1,
+      "positionLabel": "1st Place",
+      "title": "1st Place - Throne - All Time",
+      "player": {
+        "user_id": 1220,
+        "name": "Scarv"
+      },
+      "value": 68,
+      "metricLabel": "68 Games"
+    },
+    {
+      "id": "peasants_Throne_games_played_all_time_2",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Throne",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 2,
+      "positionLabel": "2nd Place",
+      "title": "2nd Place - Throne - All Time",
+      "player": {
+        "user_id": 331212,
+        "name": "Ligerion"
+      },
+      "value": 62,
+      "metricLabel": "62 Games"
+    },
+    {
+      "id": "peasants_Throne_games_played_all_time_3",
+      "role": "peasants",
+      "roleLabel": "Peasants",
+      "map": "Throne",
+      "type": "games_played",
+      "typeLabel": "All-Time Most Games Played",
+      "description": "Highest number of accepted games played through 2026.",
+      "period": "all_time",
+      "periodLabel": "All Time",
+      "position": 3,
+      "positionLabel": "3rd Place",
+      "title": "3rd Place - Throne - All Time",
+      "player": {
+        "user_id": 233755,
+        "name": "PsychoPewPew"
+      },
+      "value": 58,
+      "metricLabel": "58 Games"
+    }
+  ]
+}
